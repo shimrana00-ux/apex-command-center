@@ -1,5 +1,7 @@
 # APEX STACK Command Center
 
-LLM router, dev tools, encrypted vault, and physics lab in one page. By Shimran Alam. Tested and working: https://share.gemini.google/obcBa8fNG54U
+An LLM router, a set of dev tools, an encrypted vault, and a physics lab, all on one page.
+
+By Shimran Alam.
 
 MIT License.
